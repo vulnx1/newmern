@@ -15,7 +15,6 @@ const TaskList = ({
   const getFilteredAndSortedTasks = () => {
     let filteredTasks = [...tasks];
 
-    // Apply filter
     if (filter !== 'all') {
       filteredTasks = filteredTasks.filter(task => {
         switch (filter) {
@@ -35,7 +34,6 @@ const TaskList = ({
       });
     }
 
-    // Apply sorting
     filteredTasks.sort((a, b) => {
       switch (sortBy) {
         case 'title':
